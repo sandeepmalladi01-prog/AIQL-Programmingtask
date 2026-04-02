@@ -276,7 +276,7 @@ Fix:
 ```bash
 python -m uvicorn main:app --reload
 ```
-
+I have used python3 in my command - you may need to check if you have to use python or python3 depending on your machine
 ---
 
 ## ⚖️ Trade-offs
